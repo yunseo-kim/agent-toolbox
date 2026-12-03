@@ -9,10 +9,9 @@ metadata:
   domain: productivity
   tags: "pdf, document, processing, cli"
   author: "cpojer <christoph.pojer@gmail.com>"
-  lastUpdated: "12026-01-31"
+  lastUpdated: "12026-12-03"
   provenance: ported
 ---
-
 # nano-pdf
 
 Use `nano-pdf` to apply edits to a specific page in a PDF using a natural-language instruction.
@@ -25,5 +24,5 @@ nano-pdf edit deck.pdf 1 "Change the title to 'Q3 Results' and fix the typo in t
 
 Notes:
 
-- Page numbers are 0-based or 1-based depending on the tool’s version/config; if the result looks off by one, retry with the other.
+- Confirm the installed tool’s page numbering before editing. If it is unclear, test on a disposable copy, inspect the affected page, and restart from the original rather than editing the wrong-page result.
 - Always sanity-check the output PDF before sending it out.

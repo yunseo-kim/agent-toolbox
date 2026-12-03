@@ -10,17 +10,16 @@ metadata:
   subdomain: media-processing
   tags: "gif, search, image, tenor, giphy, cli"
   author: "cpojer <christoph.pojer@gmail.com>"
-  lastUpdated: "12026-01-31"
+  lastUpdated: "12026-12-03"
   provenance: ported
 ---
-
 # gifgrep
 
 Use `gifgrep` to search GIF providers (Tenor/Giphy), browse in a TUI, download results, and extract stills or sheets.
 
 GIF-Grab (gifgrep workflow)
 
-- Search → preview → download → extract (still/sheet) for fast review and sharing.
+- Search -> preview -> download -> extract (still/sheet) for fast review and sharing.
 
 Quick start
 
@@ -57,6 +56,12 @@ Output
 
 - `--json` prints an array of results (`id`, `title`, `url`, `preview_url`, `tags`, `width`, `height`)
 - `--format` for pipe-friendly fields (e.g., `url`)
+
+GIF asset hygiene
+
+- Before recommending or using an animated GIF URL, verify it resolves successfully, has `Content-Type: image/gif`, and is actually animated (decode and count at least two frames; a GIF header or loop flag alone is not proof).
+- Record attribution/license/source URL alongside the asset.
+- Do not hotlink when a local asset is needed: download/copy it into the project and reference the local file.
 
 Environment tweaks
 
