@@ -10,10 +10,9 @@ metadata:
   domain: productivity
   tags: "food-delivery, foodora, order-tracking, cli"
   author: "cpojer <christoph.pojer@gmail.com>"
-  lastUpdated: "12026-01-31"
+  lastUpdated: "12026-12-03"
   provenance: ported
 ---
-
 # ordercli
 
 Use `ordercli` to check past orders and track active order status (Foodora only right now).
@@ -34,7 +33,7 @@ Orders
 - Active order detail: `ordercli foodora order <orderCode>`
 - History detail JSON: `ordercli foodora history show <orderCode> --json`
 
-Reorder (adds to cart)
+Reorder (adds to cart; use `--confirm` only when the user requests the cart change, not for history or status)
 
 - Preview: `ordercli foodora reorder <orderCode>`
 - Confirm: `ordercli foodora reorder <orderCode> --confirm`
@@ -60,4 +59,3 @@ Deliveroo (WIP, not working yet)
 Notes
 
 - Use `--config /tmp/ordercli.json` for testing.
-- Confirm before any reorder or cart-changing action.
