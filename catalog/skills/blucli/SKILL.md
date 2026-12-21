@@ -9,10 +9,9 @@ metadata:
   domain: productivity
   tags: "bluos, audio, smart-speaker, iot, media-playback, cli"
   author: "cpojer <christoph.pojer@gmail.com>"
-  lastUpdated: "12026-01-31"
+  lastUpdated: "12026-12-03"
   provenance: ported
 ---
-
 # blucli (blu)
 
 Use `blu` to control Bluesound/NAD players.
@@ -21,8 +20,8 @@ Quick start
 
 - `blu devices` (pick target)
 - `blu --device <id> status`
-- `blu play|pause|stop`
-- `blu volume set 15`
+- `blu --device <id> play` (or `pause` or `stop`)
+- `blu --device <id> volume set 15`
 
 Target selection (in priority order)
 
