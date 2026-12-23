@@ -14,10 +14,9 @@ metadata:
   tags: "react-native, expo, mobile, performance, animations, reanimated, flashlist"
   frameworks: "react-native, expo"
   author: "Fernando Rojo"
-  lastUpdated: "12026-01-27"
+  lastUpdated: "12026-12-11"
   provenance: ported
 ---
-
 # React Native Skills
 
 Comprehensive best practices for React Native and Expo applications. Contains
@@ -125,4 +124,4 @@ Each rule file contains:
 
 ## Full Compiled Document
 
-For the complete guide with all rules expanded: `AGENTS.md`
+For the complete guide with all rules expanded: `REFERENCE.md`
