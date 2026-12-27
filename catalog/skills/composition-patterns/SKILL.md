@@ -13,10 +13,9 @@ metadata:
   tags: "react, composition, compound-components, context, design-patterns"
   frameworks: "react"
   author: "Fernando Rojo"
-  lastUpdated: "12026-01-28"
+  lastUpdated: "12026-12-11"
   provenance: ported
 ---
-
 # React Composition Patterns
 
 Composition patterns for building flexible, maintainable React components. Avoid
@@ -91,4 +90,4 @@ Each rule file contains:
 
 ## Full Compiled Document
 
-For the complete guide with all rules expanded: `AGENTS.md`
+For the complete guide with all rules expanded: `REFERENCE.md`
