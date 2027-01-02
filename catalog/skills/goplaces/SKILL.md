@@ -10,17 +10,18 @@ metadata:
   domain: research
   tags: "google-places, maps, location, search, cli"
   author: "cpojer <christoph.pojer@gmail.com>"
-  lastUpdated: "12026-01-31"
+  lastUpdated: "12027-01-01"
   provenance: ported
 ---
-
 # goplaces
 
 Modern Google Places API (New) CLI. Human output by default, `--json` for scripts.
 
 Install
 
-- Homebrew: `brew install steipete/tap/goplaces`
+- Homebrew: `brew install openclaw/tap/goplaces`
+- Go, if Homebrew cannot add `openclaw/tap` and this host's policy allows building from source: `go install github.com/steipete/goplaces/cmd/goplaces@latest`, with Go's bin directory on the Gateway's `PATH`
+- If Homebrew or Go is restricted on this host, ask its administrator to allow `openclaw/tap` or to install the `goplaces` binary.
 
 Config
 
@@ -39,5 +40,5 @@ Common commands
 Notes
 
 - `--no-color` or `NO_COLOR` disables ANSI color.
-- Price levels: 0..4 (free → very expensive).
+- Price levels: 0..4 (free -> very expensive).
 - Type filter sends only the first `--type` value (API accepts one).
